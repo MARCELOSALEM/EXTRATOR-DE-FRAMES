@@ -1,0 +1,5 @@
+{
+  "name": "FRAME DE VIDEO EXTRATOR",
+  "description": "A web application that allows users to upload a video, seek to a specific moment, and capture a high-quality frame as a downloadable image.",
+  "requestFramePermissions": []
+}
